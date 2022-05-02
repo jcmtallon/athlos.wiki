@@ -1,3 +1,9 @@
+# Questions
+- Focus only on track & field?
+- Focus on specific age categories?
+- 
+
+
 # Topes
 - Id.  1, 2, 3, 
 - codpru?? AD, B, C, JA, NBD
@@ -23,5 +29,43 @@ Qué es un tope?
 - Nacimiento
 - Talla
 - Peso
+
+
+## Sport
+- Marcas altas 
+- Hombres y mujeres
+- Topes
+- Tiempo, altura, distancia
+
+## Marca
+- Fecha
+- Atleta
+- Ciudad
+- Competicion
+- Viento
+- Comentario
+- Status
+- Puesto
+
+## Club
+
+## Competición
+
+## Ciudad
+
+## Ranking
+
+## Atleta
+- Nombre
+- Primer apellido
+- Segundo o más apellidos
+- Fecha de nacimiento
+- Club
+- Categoria
+- Licencia
+- Federacion
+
+## Categoría de atleta
+https://atletismosuanzes.com/pages/categoria-segun-edad
 
 
