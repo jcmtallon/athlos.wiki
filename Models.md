@@ -4,6 +4,8 @@
 - Qué es un tope?
 - Do you find yourself adding new disciplines often?
 - Birth_place important ?? 
+- Qué info nos interesa tener de un club? 
+- Qué nos interesa tener de una federación? De una competición?
 
 
 # Topes
