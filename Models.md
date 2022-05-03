@@ -6,7 +6,8 @@
 - Birth_place important ?? 
 - Qué info nos interesa tener de un club? 
 - Qué nos interesa tener de una federación? De una competición?
-
+- Cuantas federaciones? Clubes? Competiciones hay? 
+- Queremos talla, peso de un atleta???
 
 # Topes
 - Id.  1, 2, 3, 
@@ -24,50 +25,12 @@
 
 Qué es un tope?
 
-# Atletas
-- Id
-- Sexo
-- Nombre
-- Apellido1
-- Apellido2
-- Nacimiento
-- Talla
-- Peso
 
 
-## Sport
-- Marcas altas 
-- Hombres y mujeres
-- Topes
-- Tiempo, altura, distancia
-
-## Marca
-- Fecha
-- Atleta
-- Ciudad
-- Competicion
-- Viento
-- Comentario
-- Status
-- Puesto
-
-## Club
-
-## Competición
-
-## Ciudad
 
 ## Ranking
 
-## Atleta
-- Nombre
-- Primer apellido
-- Segundo o más apellidos
-- Fecha de nacimiento
-- Club
-- Categoria
-- Licencia
-- Federacion
+
 
 ## Categoría de atleta
 https://atletismosuanzes.com/pages/categoria-segun-edad
