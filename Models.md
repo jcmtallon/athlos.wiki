@@ -3,6 +3,7 @@
 - Focus on specific age categories?
 - Qué es un tope?
 - Do you find yourself adding new disciplines often?
+- Birth_place important ?? 
 
 
 # Topes
