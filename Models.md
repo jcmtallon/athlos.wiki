@@ -1,3 +1,6 @@
+Meter tema de pista cubierta. 
+Entender lo de todos los tiempos. 
+
 # Questions
 - Focus only on track & field?
 - Focus on specific age categories?
